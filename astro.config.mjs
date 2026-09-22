@@ -17,6 +17,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => !/\/(privacy|404)\/?$/.test(page),
+      lastmod: new Date(),
     }),
   ],
   build: {
